@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kalyanchitturioffical-oss.github.io/samebrain-website/sitemap.xml
